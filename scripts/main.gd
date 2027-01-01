@@ -14,10 +14,10 @@ func _process(_delta: float) -> void:
 	if is_dragging:
 		$Char.position = get_global_mouse_position()
 		$Char.velocity = Vector2.ZERO
-	if $Char.velocity == Vector2.ZERO and not is_dragging:
-		get_window().mouse_passthrough_polygon = get_clickable_area($Char/Sprite)
-	else:
 		get_window().mouse_passthrough_polygon = PackedVector2Array()
+	else:
+		var area: PackedVector2Array = get_clickable_area($Char/Sprite)
+		get_window().mouse_passthrough_polygon = area
 
 
 func _input(event: InputEvent) -> void:
