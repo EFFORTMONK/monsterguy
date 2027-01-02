@@ -4,6 +4,7 @@
 [ext_resource type="Script" uid="uid://u348farf5dqt" path="res://scripts/char.gd" id="1_pkhve"]
 [ext_resource type="Script" uid="uid://b01y64qe6uhst" path="res://scripts/state_machine.gd" id="3_jy00i"]
 [ext_resource type="Script" uid="uid://cpmfj4oe660f6" path="res://scripts/idle.gd" id="3_s4dg7"]
+[ext_resource type="Script" uid="uid://cxk0f4iswm2i0" path="res://assets/placeholder/sprites/walk.gd" id="5_ud387"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_7crg0"]
 size = Vector2(47, 38)
@@ -48,3 +49,6 @@ script = ExtResource("3_jy00i")
 
 [node name="Idle" type="Node" parent="StateMachine" unique_id=1099090258]
 script = ExtResource("3_s4dg7")
+
+[node name="Walk" type="Node" parent="StateMachine" unique_id=2095875265]
+script = ExtResource("5_ud387")

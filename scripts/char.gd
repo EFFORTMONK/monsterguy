@@ -1,3 +1,4 @@
+class_name Char
 extends CharacterBody2D
 
 var direction: int = -1
@@ -9,10 +10,5 @@ func _physics_process(delta: float) -> void:
 	# Add the gravity.
 	if not is_on_floor():
 		velocity += get_gravity() * delta
-	
-	if position.x < half_size:
-		direction = 1
-	if position.x > get_viewport_rect().size.x - half_size:
-		direction = -1
 	
 	move_and_slide()
